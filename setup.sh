@@ -14,7 +14,7 @@ HOME="${HOME:-/data/data/com.termux/files/home}"
 AZURA_PY="$HOME/azura.py"
 AZURA_WL="$HOME/.azura_wl.txt"
 GO_BIN="$HOME/go/bin"
-AZURA_PY_URL="https://raw.githubusercontent.com/GITHUB_amf85656-coder/azura/main/azura.py"
+AZURA_PY_URL="https://raw.githubusercontent.com/amf85656-coder/azura/main/azura.py"
 
 export PATH="$PATH:$GO_BIN"
 
@@ -138,7 +138,7 @@ else
         mv "$TMP_AZURA" "$AZURA_PY"
         echo "[OK] $AZURA_PY berhasil diunduh"
     else
-        echo "[!] Gagal mengunduh $AZURA_PY (pastikan URL/GITHUB_amf85656-coder sudah benar)"
+        echo "[!] Gagal mengunduh $AZURA_PY (pastikan URL/amf85656-coder sudah benar)"
     fi
 fi
 
